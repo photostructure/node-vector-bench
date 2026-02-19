@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Index Build Time</title>
+  <rect width="640" height="226" fill="#fff" rx="6" />
+  <text x="320" y="20" text-anchor="middle" font-size="15" font-weight="600" fill="#222">Index Build Time</text>
+  <text x="320" y="36" text-anchor="middle" font-size="11" fill="#888">M (100k vectors, 512d, CLIP at scale) · lower is better</text>
+  <line x1="110" y1="48" x2="110" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="205.84" y1="48" x2="205.84" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="301.67" y1="48" x2="301.67" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="397.51" y1="48" x2="397.51" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="493.34" y1="48" x2="493.34" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <text x="102" y="71" text-anchor="end" font-size="13" fill="#444">duckdb-vss</text>
+  <rect x="110" y="52" width="440" height="28" fill="#B89B0B" rx="3" opacity="0.88" />
+  <text x="556" y="71" font-size="12" fill="#555">91.8 s</text>
+  <text x="102" y="109" text-anchor="end" font-size="13" fill="#444">usearch</text>
+  <rect x="110" y="90" width="119.45" height="28" fill="#444444" rx="3" opacity="0.88" />
+  <text x="235.45" y="109" font-size="12" fill="#555">24.9 s</text>
+  <text x="102" y="147" text-anchor="end" font-size="13" fill="#444">lancedb</text>
+  <rect x="110" y="128" width="15.31" height="28" fill="#E86030" rx="3" opacity="0.88" />
+  <text x="131.31" y="147" font-size="12" fill="#555">3.19 s</text>
+  <text x="102" y="185" text-anchor="end" font-size="13" fill="#444">sqlite-vec</text>
+  <rect x="110" y="166" width="3.9" height="28" fill="#1B6B8A" rx="3" opacity="0.88" />
+  <text x="119.9" y="185" font-size="12" fill="#555">0.814 s</text>
+  <text x="110" y="214" text-anchor="middle" font-size="10" fill="#999">0</text>
+  <text x="205.84" y="214" text-anchor="middle" font-size="10" fill="#999">20.0</text>
+  <text x="301.67" y="214" text-anchor="middle" font-size="10" fill="#999">40.0</text>
+  <text x="397.51" y="214" text-anchor="middle" font-size="10" fill="#999">60.0</text>
+  <text x="493.34" y="214" text-anchor="middle" font-size="10" fill="#999">80.0</text>
+</svg>

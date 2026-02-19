@@ -1,0 +1,31 @@
+{
+  "name": "XXL (2M vectors, 512d, CLIP power user)",
+  "dataset": {
+    "name": "xxl-512d-2m",
+    "count": 2000000,
+    "dim": 512,
+    "clusters": 8000,
+    "clusterStddev": 0.1
+  },
+  "queries": {
+    "k": [1, 10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "ivf_flat"
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": true,
+    "warmupQueries": 20,
+    "groundTruthPath": "datasets/ground-truth/xxl-512d-2m.json"
+  }
+}

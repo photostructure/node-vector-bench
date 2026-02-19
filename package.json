@@ -1,0 +1,37 @@
+{
+  "name": "node-vector-bench",
+  "version": "0.1.0",
+  "description": "Implementation-agnostic vector search benchmarking for Node.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prepare": "node --max-old-space-size=16384 --import tsx/esm scripts/prepare-datasets.ts",
+    "bench": "time nice -n 19 node --max-old-space-size=16384 --import tsx/esm scripts/run-benchmark.ts",
+    "isolated": "nice -n 19 node --max-old-space-size=16384 --import tsx/esm scripts/run-isolated.ts",
+    "all": "run-s prepare bench:*",
+    "bench:xs": "npm run bench -- profiles/xs.json",
+    "bench:s": "npm run bench -- profiles/s.json",
+    "bench:m": "npm run bench -- profiles/m.json",
+    "bench:l": "npm run bench -- profiles/l.json",
+    "bench:xl": "npm run bench -- profiles/xl.json",
+    "bench:xxl": "npm run bench -- profiles/xxl.json",
+    "charts": "tsx scripts/generate-charts.ts"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "^1.4.4-r.1",
+    "@lancedb/lancedb": "^0.26.2",
+    "@photostructure/sqlite-vec": "^1.0.0",
+    "apache-arrow": "^18.1.0",
+    "cli-table3": "^0.6.5",
+    "npm-run-all2": "^8.0.4",
+    "usearch": "^2.21.4"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

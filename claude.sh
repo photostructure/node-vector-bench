@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # claude.sh — TPP-aware Claude Code wrapper for node-vector-bench
 #
+# Details: https://photostructure.com/coding/claude-code-tpp/
+#
 # Usage: ./claude.sh [claude args...]
 # Alias:  alias claude='if [ -f "./claude.sh" ]; then ./claude.sh "$@"; else command claude "$@"; fi'
 

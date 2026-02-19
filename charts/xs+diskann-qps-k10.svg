@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Queries per Second (k=10)</title>
+  <rect width="640" height="150" fill="#fff" rx="6" />
+  <text x="320" y="20" text-anchor="middle" font-size="15" font-weight="600" fill="#222">Queries per Second (k=10)</text>
+  <text x="320" y="36" text-anchor="middle" font-size="11" fill="#888">XS+DiskANN (1k vectors, 128d, smoke test) · higher is better</text>
+  <line x1="110" y1="48" x2="110" y2="122" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="209.03" y1="48" x2="209.03" y2="122" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="308.06" y1="48" x2="308.06" y2="122" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="407.09" y1="48" x2="407.09" y2="122" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="506.12" y1="48" x2="506.12" y2="122" stroke="#e8e8e8" stroke-width="1" />
+  <text x="102" y="71" text-anchor="end" font-size="13" fill="#444">sqlite-vec</text>
+  <rect x="110" y="52" width="440" height="28" fill="#1B6B8A" rx="3" opacity="0.88" />
+  <text x="556" y="71" font-size="12" fill="#555">8,890 QPS</text>
+  <text x="102" y="109" text-anchor="end" font-size="13" fill="#444">sqlite-diskann</text>
+  <rect x="110" y="90" width="93.86" height="28" fill="#F0E442" rx="3" opacity="0.88" />
+  <text x="209.86" y="109" font-size="12" fill="#555">1,900 QPS</text>
+  <text x="110" y="138" text-anchor="middle" font-size="10" fill="#999">0</text>
+  <text x="209.03" y="138" text-anchor="middle" font-size="10" fill="#999">2,000</text>
+  <text x="308.06" y="138" text-anchor="middle" font-size="10" fill="#999">4,000</text>
+  <text x="407.09" y="138" text-anchor="middle" font-size="10" fill="#999">6,000</text>
+  <text x="506.12" y="138" text-anchor="middle" font-size="10" fill="#999">8,000</text>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "name": "S (10k vectors, 512d, CLIP/FaceNet)",
+  "dataset": {
+    "name": "s-512d-10k",
+    "count": 10000,
+    "dim": 512,
+    "clusters": 40
+  },
+  "queries": {
+    "k": [1, 10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" },
+    { "name": "duckdb-vss" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "none",
+    "nprobes": 20
+  },
+  "duckdb": {
+    "metric": "l2sq"
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": false,
+    "warmupQueries": 10,
+    "groundTruthPath": "datasets/ground-truth/s-512d-10k.json"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "XL (1M vectors, 512d, CLIP large collection)",
+  "dataset": {
+    "name": "xl-512d-1m",
+    "count": 1000000,
+    "dim": 512,
+    "clusters": 4000
+  },
+  "queries": {
+    "k": [1, 10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "ivf_flat"
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": true,
+    "warmupQueries": 20,
+    "groundTruthPath": "datasets/ground-truth/xl-512d-1m.json"
+  }
+}

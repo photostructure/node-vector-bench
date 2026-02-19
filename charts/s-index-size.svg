@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Index Size</title>
+  <rect width="640" height="226" fill="#fff" rx="6" />
+  <text x="320" y="20" text-anchor="middle" font-size="15" font-weight="600" fill="#222">Index Size</text>
+  <text x="320" y="36" text-anchor="middle" font-size="11" fill="#888">S (10k vectors, 512d, CLIP/FaceNet) · lower is better</text>
+  <line x1="110" y1="48" x2="110" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="220" y1="48" x2="220" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="330" y1="48" x2="330" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="440" y1="48" x2="440" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <line x1="550" y1="48" x2="550" y2="198" stroke="#e8e8e8" stroke-width="1" />
+  <text x="102" y="71" text-anchor="end" font-size="13" fill="#444">duckdb-vss</text>
+  <rect x="110" y="52" width="420.88" height="28" fill="#B89B0B" rx="3" opacity="0.88" />
+  <text x="536.88" y="71" font-size="12" fill="#555">38.3 MB</text>
+  <text x="102" y="109" text-anchor="end" font-size="13" fill="#444">usearch</text>
+  <rect x="110" y="90" width="237.31" height="28" fill="#444444" rx="3" opacity="0.88" />
+  <text x="353.31" y="109" font-size="12" fill="#555">21.6 MB</text>
+  <text x="102" y="147" text-anchor="end" font-size="13" fill="#444">sqlite-vec</text>
+  <rect x="110" y="128" width="223.05" height="28" fill="#1B6B8A" rx="3" opacity="0.88" />
+  <text x="339.05" y="147" font-size="12" fill="#555">20.3 MB</text>
+  <text x="102" y="185" text-anchor="end" font-size="13" fill="#444">lancedb</text>
+  <rect x="110" y="166" width="215.68" height="28" fill="#E86030" rx="3" opacity="0.88" />
+  <text x="331.68" y="185" font-size="12" fill="#555">19.6 MB</text>
+  <text x="110" y="214" text-anchor="middle" font-size="10" fill="#999">0</text>
+  <text x="220" y="214" text-anchor="middle" font-size="10" fill="#999">10.0</text>
+  <text x="330" y="214" text-anchor="middle" font-size="10" fill="#999">20.0</text>
+  <text x="440" y="214" text-anchor="middle" font-size="10" fill="#999">30.0</text>
+  <text x="550" y="214" text-anchor="middle" font-size="10" fill="#999">40.0</text>
+</svg>

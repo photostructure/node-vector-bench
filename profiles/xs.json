@@ -1,0 +1,36 @@
+{
+  "name": "XS (1k vectors, 128d, dlib faces)",
+  "dataset": {
+    "name": "xs-128d-1k",
+    "count": 1000,
+    "dim": 128,
+    "clusters": 4
+  },
+  "queries": {
+    "k": [10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" },
+    { "name": "duckdb-vss" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "none",
+    "nprobes": 20
+  },
+  "duckdb": {
+    "metric": "l2sq",
+    "createIndex": false
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": false,
+    "warmupQueries": 5,
+    "groundTruthPath": "datasets/ground-truth/xs-128d-1k.json"
+  }
+}

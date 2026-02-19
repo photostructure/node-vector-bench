@@ -1,0 +1,34 @@
+{
+  "name": "M (100k vectors, 512d, CLIP at scale)",
+  "dataset": {
+    "name": "m-512d-100k",
+    "count": 100000,
+    "dim": 512,
+    "clusters": 400
+  },
+  "queries": {
+    "k": [1, 10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" },
+    { "name": "duckdb-vss" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "ivf_flat"
+  },
+  "duckdb": {
+    "metric": "l2sq"
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": true,
+    "warmupQueries": 20,
+    "groundTruthPath": "datasets/ground-truth/m-512d-100k.json"
+  }
+}

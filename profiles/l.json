@@ -1,0 +1,30 @@
+{
+  "name": "L (500k vectors, 512d, CLIP large library)",
+  "dataset": {
+    "name": "l-512d-500k",
+    "count": 500000,
+    "dim": 512,
+    "clusters": 2000
+  },
+  "queries": {
+    "k": [1, 10]
+  },
+  "libraries": [
+    { "name": "vec" },
+    { "name": "usearch" },
+    { "name": "lancedb" }
+  ],
+  "usearch": {
+    "metric": "euclidean"
+  },
+  "lancedb": {
+    "metric": "l2",
+    "indexType": "ivf_flat"
+  },
+  "metrics": {
+    "computeRecall": true,
+    "measureMemory": true,
+    "warmupQueries": 20,
+    "groundTruthPath": "datasets/ground-truth/l-512d-500k.json"
+  }
+}

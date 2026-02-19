@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 348" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Recall Scaling (k=10)</title>
+  <rect width="640" height="348" fill="#fff" rx="6" />
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="600" fill="#222">Recall Scaling (k=10)</text>
+  <text x="320" y="37" text-anchor="middle" font-size="10" font-style="italic" fill="#aaa">higher is better</text>
+  <line x1="72" y1="268" x2="616" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="272" text-anchor="end" font-size="10" fill="#999">0%</text>
+  <line x1="72" y1="226.4" x2="616" y2="226.4" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="230.4" text-anchor="end" font-size="10" fill="#999">20%</text>
+  <line x1="72" y1="184.8" x2="616" y2="184.8" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="188.8" text-anchor="end" font-size="10" fill="#999">40%</text>
+  <line x1="72" y1="143.2" x2="616" y2="143.2" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="147.2" text-anchor="end" font-size="10" fill="#999">60%</text>
+  <line x1="72" y1="101.6" x2="616" y2="101.6" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="105.6" text-anchor="end" font-size="10" fill="#999">80%</text>
+  <line x1="72" y1="60" x2="616" y2="60" stroke="#e8e8e8" stroke-width="1" />
+  <text x="64" y="64" text-anchor="end" font-size="10" fill="#999">100%</text>
+  <line x1="72" y1="60" x2="72" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="72" y="292" text-anchor="middle" font-size="11" fill="#666">10k</text>
+  <line x1="208" y1="60" x2="208" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="208" y="292" text-anchor="middle" font-size="11" fill="#666">100k</text>
+  <line x1="344" y1="60" x2="344" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="344" y="292" text-anchor="middle" font-size="11" fill="#666">500k</text>
+  <line x1="480" y1="60" x2="480" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="480" y="292" text-anchor="middle" font-size="11" fill="#666">1M</text>
+  <line x1="616" y1="60" x2="616" y2="268" stroke="#e8e8e8" stroke-width="1" />
+  <text x="616" y="292" text-anchor="middle" font-size="11" fill="#666">2M</text>
+  <text x="16" y="164" text-anchor="middle" font-size="12" fill="#888" transform="rotate(-90, 16, 164)">Recall</text>
+  <rect x="72" y="60" width="544" height="208" fill="none" stroke="#ddd" stroke-width="1" />
+  <polyline points="72,60 208,60 344,60 480,60 616,60" fill="none" stroke="#1B6B8A" stroke-width="2.5" stroke-linejoin="round" opacity="0.85" />
+  <circle cx="72" cy="60" r="4.5" fill="#1B6B8A" stroke="#fff" stroke-width="1.5" />
+  <circle cx="208" cy="60" r="4.5" fill="#1B6B8A" stroke="#fff" stroke-width="1.5" />
+  <circle cx="344" cy="60" r="4.5" fill="#1B6B8A" stroke="#fff" stroke-width="1.5" />
+  <circle cx="480" cy="60" r="4.5" fill="#1B6B8A" stroke="#fff" stroke-width="1.5" />
+  <circle cx="616" cy="60" r="4.5" fill="#1B6B8A" stroke="#fff" stroke-width="1.5" />
+  <polyline points="72,61.35 208,60.73 344,61.46 480,63.95 616,70.82" fill="none" stroke="#444444" stroke-width="2.5" stroke-linejoin="round" opacity="0.85" />
+  <circle cx="72" cy="61.35" r="4.5" fill="#444444" stroke="#fff" stroke-width="1.5" />
+  <circle cx="208" cy="60.73" r="4.5" fill="#444444" stroke="#fff" stroke-width="1.5" />
+  <circle cx="344" cy="61.46" r="4.5" fill="#444444" stroke="#fff" stroke-width="1.5" />
+  <circle cx="480" cy="63.95" r="4.5" fill="#444444" stroke="#fff" stroke-width="1.5" />
+  <circle cx="616" cy="70.82" r="4.5" fill="#444444" stroke="#fff" stroke-width="1.5" />
+  <polyline points="72,60 208,66.86 344,177 480,207.26 616,221.41" fill="none" stroke="#E86030" stroke-width="2.5" stroke-linejoin="round" opacity="0.85" />
+  <circle cx="72" cy="60" r="4.5" fill="#E86030" stroke="#fff" stroke-width="1.5" />
+  <circle cx="208" cy="66.86" r="4.5" fill="#E86030" stroke="#fff" stroke-width="1.5" />
+  <circle cx="344" cy="177" r="4.5" fill="#E86030" stroke="#fff" stroke-width="1.5" />
+  <circle cx="480" cy="207.26" r="4.5" fill="#E86030" stroke="#fff" stroke-width="1.5" />
+  <circle cx="616" cy="221.41" r="4.5" fill="#E86030" stroke="#fff" stroke-width="1.5" />
+  <polyline points="72,60.42 208,60.73" fill="none" stroke="#B89B0B" stroke-width="2.5" stroke-linejoin="round" opacity="0.85" />
+  <circle cx="72" cy="60.42" r="4.5" fill="#B89B0B" stroke="#fff" stroke-width="1.5" />
+  <circle cx="208" cy="60.73" r="4.5" fill="#B89B0B" stroke="#fff" stroke-width="1.5" />
+  <line x1="72" y1="60.44" x2="68" y2="77" stroke="#999" stroke-width="0.75" opacity="0.4" />
+  <rect x="18" y="45" width="48" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="64" y="56" text-anchor="end" font-size="10" font-weight="500" fill="#1B6B8A">vec 100%</text>
+  <rect x="7" y="59" width="59" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="64" y="70" text-anchor="end" font-size="10" font-weight="500" fill="#E86030">lance 100%</text>
+  <rect x="-4" y="73" width="70" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="64" y="84" text-anchor="end" font-size="10" font-weight="500" fill="#B89B0B">duckdb 99.8%</text>
+  <rect x="-9.5" y="87" width="75.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="64" y="98" text-anchor="end" font-size="10" font-weight="500" fill="#444444">usearch 99.4%</text>
+  <line x1="208" y1="62.08" x2="208" y2="84.86" stroke="#999" stroke-width="0.75" opacity="0.4" />
+  <rect x="184" y="77.86" width="48" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="208" y="88.86" text-anchor="middle" font-size="10" font-weight="500" fill="#1B6B8A">vec 100%</text>
+  <rect x="170.25" y="91.86" width="75.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="208" y="102.86" text-anchor="middle" font-size="10" font-weight="500" fill="#444444">usearch 99.7%</text>
+  <rect x="173" y="105.86" width="70" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="208" y="116.86" text-anchor="middle" font-size="10" font-weight="500" fill="#B89B0B">duckdb 99.7%</text>
+  <rect x="175.75" y="119.86" width="64.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="208" y="130.86" text-anchor="middle" font-size="10" font-weight="500" fill="#E86030">lance 96.7%</text>
+  <line x1="344" y1="99.49" x2="348" y2="99.49" stroke="#999" stroke-width="0.75" opacity="0.4" />
+  <rect x="350" y="74.49" width="48" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="352" y="85.49" text-anchor="start" font-size="10" font-weight="500" fill="#1B6B8A">vec 100%</text>
+  <rect x="350" y="88.49" width="75.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="352" y="99.49" text-anchor="start" font-size="10" font-weight="500" fill="#444444">usearch 99.3%</text>
+  <rect x="350" y="102.49" width="64.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="352" y="113.49" text-anchor="start" font-size="10" font-weight="500" fill="#E86030">lance 43.7%</text>
+  <line x1="480" y1="110.4" x2="484" y2="110.4" stroke="#999" stroke-width="0.75" opacity="0.4" />
+  <rect x="486" y="85.4" width="48" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="488" y="96.4" text-anchor="start" font-size="10" font-weight="500" fill="#1B6B8A">vec 100%</text>
+  <rect x="486" y="99.4" width="75.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="488" y="110.4" text-anchor="start" font-size="10" font-weight="500" fill="#444444">usearch 98.1%</text>
+  <rect x="486" y="113.4" width="64.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="488" y="124.4" text-anchor="start" font-size="10" font-weight="500" fill="#E86030">lance 29.2%</text>
+  <line x1="616" y1="117.41" x2="612" y2="117.41" stroke="#999" stroke-width="0.75" opacity="0.4" />
+  <rect x="562" y="92.41" width="48" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="608" y="103.41" text-anchor="end" font-size="10" font-weight="500" fill="#1B6B8A">vec 100%</text>
+  <rect x="534.5" y="106.41" width="75.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="608" y="117.41" text-anchor="end" font-size="10" font-weight="500" fill="#444444">usearch 94.8%</text>
+  <rect x="545.5" y="120.41" width="64.5" height="14" fill="#fff" opacity="0.75" rx="2" />
+  <text x="608" y="131.41" text-anchor="end" font-size="10" font-weight="500" fill="#E86030">lance 22.4%</text>
+  <circle cx="40" cy="332" r="5" fill="#1B6B8A" />
+  <text x="50" y="336" font-size="12" fill="#444">sqlite-vec</text>
+  <circle cx="200" cy="332" r="5" fill="#444444" />
+  <text x="210" y="336" font-size="12" fill="#444">usearch</text>
+  <circle cx="360" cy="332" r="5" fill="#E86030" />
+  <text x="370" y="336" font-size="12" fill="#444">lancedb</text>
+  <circle cx="520" cy="332" r="5" fill="#B89B0B" />
+  <text x="530" y="336" font-size="12" fill="#444">duckdb-vss</text>
+</svg>
